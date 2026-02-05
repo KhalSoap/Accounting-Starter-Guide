@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Choose a Path • Accounting Career Starter Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="brand-title">Accounting Career Starter Guide</div>
+          <span class="brand-sub">Learn the Basics</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Site navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="start-here.html">Start Here</a>
+        <a data-nav href="paths.html">Choose a Path</a>
+        <a data-nav href="degrees.html">Degrees & CPA</a>
+        <a data-nav href="recruiting.html">Recruiting Toolkit</a>
+        <a data-nav href="dictionary.html">Dictionary</a>
+        <a data-nav href="resources.html">Resources</a>
+        <a data-nav href="faqs.html">FAQs</a>
+        <a data-nav href="education.html">Education</a>
+        <a data-nav href="internships.html">Internships</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="section">
+      <h2>Choose a Path</h2>
+
+      <div class="grid2">
+        <div class="lane audit">
+          <div class="badge audit"><span class="badge-dot"></span> AUDIT / ASSURANCE</div>
+          <ul class="list">
+            <li>Often includes understanding a client’s business, evaluating internal controls, and testing evidence.</li>
+            <li>Good fit if you like: variety, structured work, teamwork, learning how organizations operate.</li>
+            <li>Reality check: workload can increase around reporting deadlines (“busy season”). Timing varies.</li>
+          </ul>
+        </div>
+
+        <div class="lane tax">
+          <div class="badge tax"><span class="badge-dot"></span> TAX</div>
+          <ul class="list">
+            <li>Often includes filings, documentation, research, and (sometimes) planning work.</li>
+            <li>Good fit if you like: research, rules, writing, detailed analysis, long-term specialization.</li>
+            <li>Reality check: deadlines can spike around filing seasons. Timing varies by client type and team.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lane advisory" style="margin-top:14px">
+        <div class="badge advisory"><span class="badge-dot"></span> ADVISORY (VARIES BY FIRM)</div>
+        <p>
+          “Advisory” can mean different things depending on the firm and office (examples: risk, internal audit, transaction support,
+          accounting advisory, or other consulting-style services).
+        </p>
+        <p>
+          <em>Uncertainty note:</em> Because labels vary, treat “advisory” as a bucket—verify using each firm’s service-line descriptions.
+        </p>
+      </div>
+
+<div class="card" style="margin-top:14px">
+  <h3>Quick self-check (3–4 minutes)</h3>
+  <p class="muted">
+    Select statements that sound like you right now. This gives a starting suggestion (audit, tax, advisory) — not a permanent label.
+  </p>
+
+  <div class="quiz" aria-label="Accounting path self-check">
+    <div><strong>Pick 4–10 statements that fit.</strong></div>
+
+    <!-- AUDIT-leaning -->
+    <div class="row" style="display:grid; gap:8px">
+      <label><input type="checkbox" class="q-audit"> I like structured work with clear steps and expectations.</label>
+      <label><input type="checkbox" class="q-audit"> I want broad exposure to different companies or industries early on.</label>
+      <label><input type="checkbox" class="q-audit"> I enjoy teamwork and coordinating with multiple people.</label>
+      <label><input type="checkbox" class="q-audit"> I like understanding how a business process works end-to-end.</label>
+      <label><input type="checkbox" class="q-audit"> I’m okay with repeating a process and improving efficiency over time.</label>
+
+      <!-- TAX-leaning -->
+      <label><input type="checkbox" class="q-tax"> I like researching rules and writing up conclusions.</label>
+      <label><input type="checkbox" class="q-tax"> I enjoy detailed work where accuracy matters a lot.</label>
+      <label><input type="checkbox" class="q-tax"> I like having a “right answer” (or the best-supported answer) based on guidance.</label>
+      <label><input type="checkbox" class="q-tax"> I’d rather go deep in a specialty over time than switch industries often.</label>
+      <label><input type="checkbox" class="q-tax"> I’m comfortable reading technical material and applying it carefully.</label>
+
+      <!-- ADVISORY-leaning -->
+      <label><input type="checkbox" class="q-advisory"> I like solving new problems where the steps aren’t always defined.</label>
+      <label><input type="checkbox" class="q-advisory"> I enjoy presenting insights or recommendations (not just completing a process).</label>
+      <label><input type="checkbox" class="q-advisory"> I like variety and change more than routine.</label>
+      <label><input type="checkbox" class="q-advisory"> I’m comfortable with ambiguity and asking good questions to clarify goals.</label>
+      <label><input type="checkbox" class="q-advisory"> I’m interested in business decisions (risk, transactions, strategy) and want work close to that.</label>
+
+      <!-- GENERAL / TIEBREAKER statements (count toward multiple lanes) -->
+      <label><input type="checkbox" class="q-both-at"> I prefer predictable deadlines and planning ahead (less last-minute change).</label>
+      <label><input type="checkbox" class="q-both-aa"> I like fast-moving deadlines and don’t mind switching tasks quickly.</label>
+      <label><input type="checkbox" class="q-both-ta"> I enjoy both research and explaining things to non-experts.</label>
+    </div>
+
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+      <button class="btn" type="button" onclick="scorePathSelfCheck()">Get my starting suggestion</button>
+      <button class="btn" type="button" onclick="resetPathSelfCheck()">Reset</button>
+    </div>
+
+    <div id="quizResult" class="muted" style="margin-top:10px" role="status" aria-live="polite"></div>
+  </div>
+</div>
+
+
+      <div class="sources">
+        <h4>Sources</h4>
+        <ul>
+          <li><a href="https://www.pwc.com/m1/en/services/assurance/what-is-an-audit.html" target="_blank" rel="noopener">PwC – What is an audit?</a></li>
+          <li><a href="https://www.investopedia.com/terms/a/audit.asp" target="_blank" rel="noopener">Investopedia – Audit overview</a></li>
+          <li><a href="https://www.investopedia.com/terms/t/tax-accounting.asp" target="_blank" rel="noopener">Investopedia – Tax accounting overview</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">Tip: If you still feel unsure about which path is right for you, try to get in contact with an accounting professional on LinkdIn and schedule a chat with them to learn more!.</div>
+  </div>
+</body>
+</html>
